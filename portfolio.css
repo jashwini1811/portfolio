@@ -1,0 +1,76 @@
+.container{
+   background-color: black;
+   color:white;
+}
+body{
+   font-family: Arial, sans-serif;
+}
+.hero{
+   background-color: white;
+   padding: 80px 0;
+}
+.name{
+   font-size: 55px;
+   color:white;
+   font-weight: bold;
+}
+.profile-img{
+   width: 200px;
+   height: 200px;
+   border-radius: 50%;
+   object-fit: cover;
+   border: 5px solid white;
+}
+.about-text{
+   max-width: 700px;
+   margin: auto;
+   color: gray;
+   font-size: 18px;
+}
+.skill-box{
+   background-color: #0d6efd;
+   color: white;
+   padding: 25px;
+   border-radius: 10px;
+   font-size: 20px;
+}
+.experience-box{
+   background-color:white;
+   padding: 30px;
+   border-radius: 10px;
+}
+.project-card{
+   transition: 0.3s;
+}
+.project-card:hover{
+   transform: translateY(-8px);
+}
+.card-img-top{
+   height: 220px;
+   object-fit: cover;
+}
+@media(max-width:768px){
+   .name{
+       font-size: 40px;
+   }
+   .profile-img{
+       width: 220px;
+       height: 220px;
+   }
+}
+.social-icons i{
+   font-size: 28px;
+   margin-right: 20px;
+   cursor: pointer;
+}
+.social-icons i:hover{
+   color: #38bdf8;
+}
+.social-icons i{
+   font-size: 28px;
+   margin-right: 20px;
+   cursor: pointer;
+}
+.background{
+   background-image:url(background.jpg);
+}
